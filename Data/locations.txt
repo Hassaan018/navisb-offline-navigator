@@ -1,0 +1,30 @@
+0 560 255 Sector F-6
+1 480 255 Sector F-7
+2 400 250 Sector F-8
+3 240 255 Sector F-10
+4 160 255 Sector F-11
+5 575 350 Sector G-6
+6 490 357 Sector G-7
+7 395 352 Sector G-8
+8 315 340 Sector G-9
+9 240 345 Sector G-10
+10 160 345 Sector G-11
+11 400 440 Sector H-8
+12 315 445 Sector H-9
+13 400 530 Sector I-8
+14 315 530 Sector I-9
+15 440 118 Landmark Faisal Mosque
+16 545 55 Landmark Daman-e-Koh
+17 432 290 Shopping Centaurus Mall
+18 545 430 Landmark Pakistan Monument
+19 447 392 Landmark Zero Point
+20 432 335 Hospital PIMS Hospital
+21 320 255 Park F-9 Park
+22 548 300 Shopping Blue Area
+23 692 300 Landmark D-Chowk
+24 725 385 Park Rawal Lake
+25 500 588 Landmark Faizabad
+26 428 470 University SZABIST
+27 80 430 University NUST
+28 600 150 Park Islamabad Zoo
+29 345 392 Landmark Peshawar Morr
