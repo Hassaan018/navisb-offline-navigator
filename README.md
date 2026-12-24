@@ -125,4 +125,4 @@ Quick sort struggles with categories because many places share the same one, whi
 
 ## About
 
-Final project for the Data Structures and Algorithms Lab at Shaheed Zulfikar Ali Bhutto Institute of Science & Technology (SZABIST), submitted to Sir Adeel Ahmed in December 2026. The map font is [DejaVu Sans](https://dejavu-fonts.github.io).
+Final project for the Data Structures and Algorithms Lab at Shaheed Zulfikar Ali Bhutto Institute of Science & Technology (SZABIST). The map font is [DejaVu Sans](https://dejavu-fonts.github.io).
